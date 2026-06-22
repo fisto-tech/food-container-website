@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fisto - Containers with Character</title>
+    <meta name="description" content="Discover premium food containers that keep your fresh ingredients happy. Experience interactive food characters and sleek packaging design.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Fredoka:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor">
+        <span class="cursor-text">TICKLE ME</span>
+    </div>
+    <div class="cursor-dot"></div>
+
+    <!-- Noise Overlay for Premium Texture -->
+    <div class="noise-overlay"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="nav-container" style="justify-content: flex-start;">
+            <a href="#" class="logo-custom">
+                <img src="assets/images/fisto-logo.svg" alt="FISTO Tech Pvt Ltd" class="fisto-svg-logo">
+            </a>
+        </div>
+    </header>
+
+    <!-- Fixed Side Navigation Arrows (Visible only in explore section) -->
+    <button class="nav-arrow prev-arrow magnetic-btn" id="prev-slide-btn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+    </button>
+    
+    <button class="nav-arrow next-arrow magnetic-btn" id="next-slide-btn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+    </button>
+
+    <!-- Fixed Bottom Navigation Bar (Visible only in explore section) -->
+    <div class="fixed-bottom-nav">
+        <div class="bottom-features-icons">
+            <div class="bottom-feature-item">
+                <div class="feature-icon-circle">
+                    <svg viewBox="0 0 24 24" class="feature-icon" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 11 2 2 4-4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                </div>
+                <div class="feature-text-block">
+                    <span class="feature-label">FOOD</span>
+                    <span class="feature-sublabel">GRADE</span>
+                </div>
+            </div>
+            
+            <div class="nav-separator"></div>
+
+            <div class="bottom-feature-item">
+                <div class="feature-icon-circle">
+                    <svg viewBox="0 0 24 24" class="feature-icon" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22a7 7 0 0 0 7-7c0-4.3-7-11-7-11S5 10.7 5 15a7 7 0 0 0 7 7z"></path></svg>
+                </div>
+                <div class="feature-text-block">
+                    <span class="feature-label">LEAK</span>
+                    <span class="feature-sublabel">PROOF</span>
+                </div>
+            </div>
+
+            <a href="#contact" class="shop-now-btn magnetic-btn">
+                <span>SHOP NOW</span>
+                <div class="shop-cart-circle">
+                    <svg class="shop-cart-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                </div>
+            </a>
+
+            <div class="bottom-feature-item">
+                <div class="feature-icon-circle">
+                    <svg viewBox="0 0 24 24" class="feature-icon" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 3.5 1 9.8A7 7 0 0 1 11 20z"></path><path d="M9 11a4.2 4.2 0 0 0-4-4"></path></svg>
+                </div>
+                <div class="feature-text-block">
+                    <span class="feature-label">MICROWAVE</span>
+                    <span class="feature-sublabel">SAFE</span>
+                </div>
+            </div>
+
+            <div class="nav-separator"></div>
+
+            <div class="bottom-feature-item">
+                <div class="feature-icon-circle">
+                    <svg viewBox="0 0 24 24" class="feature-icon" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><line x1="6" y1="8" x2="6" y2="16"></line><line x1="10" y1="8" x2="10" y2="16"></line><path d="M14 8h4v8h-4z"></path></svg>
+                </div>
+                <div class="feature-text-block">
+                    <span class="feature-label">ECO</span>
+                    <span class="feature-sublabel">FRIENDLY</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Smooth Scroll Container (Lenis) -->
+    <main class="scroll-container">
+        
+        <!-- HERO SECTION (Homescreen) -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <div class="hero-line1">
+                        <span class="word-our">OUR</span>
+                        <span class="word-product">PRODUCT</span>
+                    </div>
+                    <div class="hero-line2">
+                        <span class="word-packaging">PACKAGING</span>
+                    </div>
+                    <div class="hero-line3">
+                        <span class="word-solutions">SOLUTIONS</span>
+                    </div>
+                </h1>
+            </div>
+        </section>
+
+        <!-- HORIZONTAL SLIDER SECTION -->
+        <section id="explore" class="slider-section-pinned">
+            <div class="horizontal-scroll-wrapper">
+                <div class="top-dashed-line"></div>
+                <div class="middle-dashed-line"></div>
+
+                <!-- Slide 1: Round (Product No. 01) -->
+                <div class="slide-panel panel-round" data-theme="round" data-prod-num="01">
+                    <div class="backdrop-circle circle-blue"></div>
+                    <div class="bg-watermark-text">CONTAINER</div>
+                    <div class="slide-content-grid">
+                        <div class="slide-info-panel">
+                            <div class="product-number-pill">PRODUCT NO.01</div>
+                            <h2 class="slide-title">ROUND</h2>
+                        </div>
+                        <div class="slide-visual-panel">
+                            <div class="product-showcase">
+                                <img src="assets/images/product-webp-images/round-container.webp" alt="Round Container" class="main-product-img">
+                                
+                                <!-- Floating Mascot (Strawberry) -->
+                                <div class="char-wrapper pos-top-left strawberry-char" data-character="strawberry">
+                                    <img src="assets/images/ingredients-webp-images/strawberry.webp" alt="Strawberry" class="char-base-img">
+                                    <svg class="char-face-svg" viewBox="0 0 100 100"></svg>
+                                    <div class="char-bubble">So Shy!</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2: Ice Cream (Product No. 02) -->
+                <div class="slide-panel panel-icecream" data-theme="ice-cream" data-prod-num="02">
+                    <div class="backdrop-circle circle-green"></div>
+                    <div class="bg-watermark-text">CONTAINER</div>
+                    <div class="slide-content-grid">
+                        <div class="slide-info-panel">
+                            <div class="product-number-pill">PRODUCT NO. 02</div>
+                            <h2 class="slide-title">ICE CREAM</h2>
+                        </div>
+                        <div class="slide-visual-panel">
+                            <div class="product-showcase">
+                                <img src="assets/images/product-webp-images/ice-cream-container.webp" alt="Ice Cream Container" class="main-product-img">
+                                
+                                <!-- Floating Mascot (Ice Cream) -->
+                                <div class="char-wrapper pos-top-right ice-cream-char" data-character="ice-cream">
+                                    <img src="assets/images/ingredients-webp-images/ice-cream.webp" alt="Ice Cream" class="char-base-img">
+                                    <svg class="char-face-svg" viewBox="0 0 100 100"></svg>
+                                    <div class="char-bubble">So Cold!</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3: Sweet Box (Product No. 03) -->
+                <div class="slide-panel panel-sweetbox" data-theme="sweet-box" data-prod-num="03">
+                    <div class="backdrop-circle circle-orange"></div>
+                    <div class="bg-watermark-text">CONTAINER</div>
+                    <div class="slide-content-grid">
+                        <div class="slide-info-panel">
+                            <div class="product-number-pill">PRODUCT NO. 03</div>
+                            <h2 class="slide-title">SWEET BOX</h2>
+                        </div>
+                        <div class="slide-visual-panel">
+                            <div class="product-showcase">
+                                <img src="assets/images/product-webp-images/sweet-box-container.webp" alt="Sweet Box Container" class="main-product-img">
+                                
+                                <!-- Floating Mascot (Laddoo) -->
+                                <div class="char-wrapper pos-top-left laddoo-char" data-character="laddoo">
+                                    <img src="assets/images/ingredients-webp-images/laddoo.webp" alt="Laddoo" class="char-base-img">
+                                    <svg class="char-face-svg" viewBox="0 0 100 100"></svg>
+                                    <div class="char-bubble">Sweet!</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4: Oval (Product No. 04) -->
+                <div class="slide-panel panel-oval" data-theme="oval" data-prod-num="04">
+                    <div class="backdrop-circle circle-pink"></div>
+                    <div class="bg-watermark-text">CONTAINER</div>
+                    <div class="slide-content-grid">
+                        <div class="slide-info-panel">
+                            <div class="product-number-pill">PRODUCT NO. 04</div>
+                            <h2 class="slide-title">OVAL</h2>
+                        </div>
+                        <div class="slide-visual-panel">
+                            <div class="product-showcase">
+                                <img src="assets/images/product-webp-images/oval-container.webp" alt="Oval Container" class="main-product-img">
+                                
+                                <!-- Floating Mascot (Thean Mittai) -->
+                                <div class="char-wrapper pos-top-right thean-mittai-char" data-character="thean-mittai">
+                                    <img src="assets/images/ingredients-webp-images/thean-mittai.webp" alt="Thean Mittai" class="char-base-img">
+                                    <svg class="char-face-svg" viewBox="0 0 100 100"></svg>
+                                    <div class="char-bubble">Delicious!</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 5: Round Square (Product No. 05) -->
+                <div class="slide-panel panel-roundsquare" data-theme="round-square" data-prod-num="05">
+                    <div class="backdrop-circle circle-teal"></div>
+                    <div class="bg-watermark-text">CONTAINER</div>
+                    <div class="slide-content-grid">
+                        <div class="slide-info-panel">
+                            <div class="product-number-pill">PRODUCT NO. 05</div>
+                            <h2 class="slide-title">ROUND SQU</h2>
+                        </div>
+                        <div class="slide-visual-panel">
+                            <div class="product-showcase">
+                                <img src="assets/images/product-webp-images/round-square-container.webp" alt="Round Square Container" class="main-product-img">
+                                
+                                <!-- Floating Mascot (Chilli) -->
+                                <div class="char-wrapper pos-top-left green-chilli-char" data-character="green-chilli">
+                                    <img src="assets/images/ingredients-webp-images/green-chilli.webp" alt="Green Chilli" class="char-base-img">
+                                    <svg class="char-face-svg" viewBox="0 0 100 100"></svg>
+                                    <div class="char-bubble">Spicy!</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 6: Rectangle (Product No. 06) -->
+                <div class="slide-panel panel-rectangle" data-theme="rectangle" data-prod-num="06">
+                    <div class="backdrop-circle circle-deeppurple"></div>
+                    <div class="bg-watermark-text">CONTAINER</div>
+                    <div class="slide-content-grid">
+                        <div class="slide-info-panel">
+                            <div class="product-number-pill">PRODUCT NO. 06</div>
+                            <h2 class="slide-title">RECTANGLE</h2>
+                        </div>
+                        <div class="slide-visual-panel">
+                            <div class="product-showcase">
+                                <img src="assets/images/product-webp-images/rectangle-container.webp" alt="Rectangle Container" class="main-product-img">
+                                
+                                <!-- Floating Mascot (Leg Piece) -->
+                                <div class="char-wrapper pos-bottom-right leg-piece-char" data-character="leg-piece">
+                                    <img src="assets/images/ingredients-webp-images/leg-piece.webp" alt="Leg Piece" class="char-base-img">
+                                    <svg class="char-face-svg" viewBox="0 0 100 100"></svg>
+                                    <div class="char-bubble">Crunchy!</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 7: Tamper Evident (Product No. 07) -->
+                <div class="slide-panel panel-tamper" data-theme="tamper-evident" data-prod-num="07">
+                    <div class="backdrop-circle circle-purple"></div>
+                    <div class="bg-watermark-text">CONTAINER</div>
+                    <div class="slide-content-grid">
+                        <div class="slide-info-panel">
+                            <div class="product-number-pill">PRODUCT NO.07</div>
+                            <h2 class="slide-title">TAMPER EV</h2>
+                        </div>
+                        <div class="slide-visual-panel">
+                            <div class="product-showcase">
+                                <img src="assets/images/product-webp-images/tamper-evident-container.webp" alt="Tamper Evident Container" class="main-product-img">
+                                
+                                <!-- Floating Mascot (Sweet) -->
+                                <div class="char-wrapper pos-top-right sweet-char" data-character="sweet">
+                                    <img src="assets/images/ingredients-webp-images/sweet.webp" alt="Sweet" class="char-base-img">
+                                    <svg class="char-face-svg" viewBox="0 0 100 100"></svg>
+                                    <div class="char-bubble">So Sweet!</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TECHNOLOGY BENTO FEATURES -->
+        <section id="features" class="bento-section">
+            <div class="bento-header">
+                <span class="bento-tag">Designed for Perfection</span>
+                <h2 class="bento-title">Fisto Technical Standards</h2>
+                <p class="bento-subtitle">How we combine advanced materials, precision sealing, and user-centric shapes to deliver the ultimate container experience.</p>
+            </div>
+            
+            <div class="bento-grid">
+                <!-- Card 1: Material -->
+                <div class="bento-card card-large">
+                    <div class="bento-card-bg"></div>
+                    <div class="bento-card-content">
+                        <span class="bento-icon">🛡️</span>
+                        <h3>BPA-Free Virgin Polymers</h3>
+                        <p>Every single container is molded from 100% food-grade virgin polypropylene, ensuring absolutely no toxic leaching, microplastics, or odor retention even under high heat.</p>
+                        <div class="bento-stats">
+                            <div class="stat-item">
+                                <span class="stat-num">0%</span>
+                                <span class="stat-label">BPA & Phthalates</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-num">120°C</span>
+                                <span class="stat-label">Max Heat Limit</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Freezer -->
+                <div class="bento-card card-medium">
+                    <div class="bento-card-bg"></div>
+                    <div class="bento-card-content">
+                        <span class="bento-icon">❄️</span>
+                        <h3>Deep Freeze Safe</h3>
+                        <p>Modified structure ensures that the containers remain flexible rather than turning brittle at freezing temperatures. Perfect for preserving ice creams, meats, and bulk meals.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Airtight -->
+                <div class="bento-card card-small">
+                    <div class="bento-card-bg"></div>
+                    <div class="bento-card-content">
+                        <span class="bento-icon">🔒</span>
+                        <h3>Hermetic Lock</h3>
+                        <p>Silicone gaskets combined with engineered snap hinges produce a perfect airtight barrier.</p>
+                    </div>
+                </div>
+
+                <!-- Card 4: Microwave -->
+                <div class="bento-card card-small">
+                    <div class="bento-card-bg"></div>
+                    <div class="bento-card-content">
+                        <span class="bento-icon">♨️</span>
+                        <h3>Microwave Safe</h3>
+                        <p>Steam vents built into the lids allow safe steam venting during reheating.</p>
+                    </div>
+                </div>
+
+                <!-- Card 5: Stackability -->
+                <div class="bento-card card-medium">
+                    <div class="bento-card-bg"></div>
+                    <div class="bento-card-content">
+                        <span class="bento-icon">🧱</span>
+                        <h3>Smart Stack Design</h3>
+                        <p>The lids feature nested grooves that fit the bases of same-size containers perfectly, preventing slides, collapses, and clutter inside your cupboards or refrigerator shelves.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER / CONTACT SECTION -->
+        <footer id="contact" class="footer-section">
+            <div class="footer-bg-glow"></div>
+            <div class="footer-container">
+                <div class="footer-main">
+                    <div class="footer-brand">
+                        <span class="footer-logo-text">FIST-O TECH PVT LTD</span>
+                        <p class="footer-brand-desc">Creating beautiful, hyper-functional food packaging that speaks freshness and brings a smile to your everyday meals.</p>
+                    </div>
+                    <div class="footer-nav">
+                        <h4>Explore</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#explore">Containers</a></li>
+                            <li><a href="#features">Technology</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-socials">
+                        <h4>Connect</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link">Instagram</a>
+                            <a href="#" class="social-link">LinkedIn</a>
+                            <a href="#" class="social-link">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Fisto Packaging Systems. All rights reserved.</p>
+                    <p>Designed with Love &amp; Character.</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- GSAP & ScrollTrigger & Lenis Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
+    <!-- Custom Scripts -->
+    <script src="index.js"></script>
+</body>
+</html>
